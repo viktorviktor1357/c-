@@ -1,0 +1,15 @@
+F:\работы кст\павлов\C#\dz14_11.04\dz14_11.04\dz14_11.04\obj\Debug\dz14_11.04.csproj.AssemblyReference.cache
+F:\работы кст\павлов\C#\dz14_11.04\dz14_11.04\dz14_11.04\obj\Debug\MainWindow.g.cs
+F:\работы кст\павлов\C#\dz14_11.04\dz14_11.04\dz14_11.04\obj\Debug\App.g.cs
+F:\работы кст\павлов\C#\dz14_11.04\dz14_11.04\dz14_11.04\obj\Debug\dz14_11.04_MarkupCompile.cache
+F:\работы кст\павлов\C#\dz14_11.04\dz14_11.04\dz14_11.04\obj\Debug\dz14_11.04_MarkupCompile.lref
+F:\работы кст\павлов\C#\dz14_11.04\dz14_11.04\dz14_11.04\bin\Debug\dz14_11.04.exe.config
+F:\работы кст\павлов\C#\dz14_11.04\dz14_11.04\dz14_11.04\bin\Debug\dz14_11.04.exe
+F:\работы кст\павлов\C#\dz14_11.04\dz14_11.04\dz14_11.04\bin\Debug\dz14_11.04.pdb
+F:\работы кст\павлов\C#\dz14_11.04\dz14_11.04\dz14_11.04\obj\Debug\MainWindow.baml
+F:\работы кст\павлов\C#\dz14_11.04\dz14_11.04\dz14_11.04\obj\Debug\dz14_11.04.g.resources
+F:\работы кст\павлов\C#\dz14_11.04\dz14_11.04\dz14_11.04\obj\Debug\dz14_11._04.Properties.Resources.resources
+F:\работы кст\павлов\C#\dz14_11.04\dz14_11.04\dz14_11.04\obj\Debug\dz14_11.04.csproj.GenerateResource.cache
+F:\работы кст\павлов\C#\dz14_11.04\dz14_11.04\dz14_11.04\obj\Debug\dz14_11.04.csproj.CoreCompileInputs.cache
+F:\работы кст\павлов\C#\dz14_11.04\dz14_11.04\dz14_11.04\obj\Debug\dz14_11.04.exe
+F:\работы кст\павлов\C#\dz14_11.04\dz14_11.04\dz14_11.04\obj\Debug\dz14_11.04.pdb

@@ -1,0 +1,95 @@
+﻿<Window x:Class="Charging.AddEquipmentWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Добавление оборудования" Height="450" Width="500"
+        WindowStartupLocation="CenterScreen"
+        Background="#FF1E1E1E">
+
+    <Window.Resources>
+        <Style x:Key="InputLabelStyle" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Margin" Value="0,0,0,5"/>
+        </Style>
+
+        <Style x:Key="InputFieldStyle" TargetType="Control">
+            <Setter Property="Margin" Value="0,0,0,15"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Background" Value="#FF252526"/>
+            <Setter Property="BorderBrush" Value="#FF3F51B5"/>
+        </Style>
+
+        <Style x:Key="DialogButtonStyle" TargetType="Button">
+            <Setter Property="Margin" Value="0,15,0,0"/>
+            <Setter Property="Padding" Value="12,6"/>
+            <Setter Property="Background" Value="#FF3F51B5"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="MinWidth" Value="100"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Добавление оборудования" 
+                   Grid.Row="0"
+                   FontSize="18"
+                   FontWeight="Bold"
+                   Foreground="White"
+                   Margin="0,0,0,20"/>
+
+        <TextBlock Text="Категория:" 
+                   Grid.Row="1"
+                   Style="{StaticResource InputLabelStyle}"/>
+        <ComboBox x:Name="CategoryComboBox"
+                  Grid.Row="2"
+                  Style="{StaticResource InputFieldStyle}"
+                  DisplayMemberPath="Name"
+                  SelectedValuePath="Id"/>
+
+        <TextBlock Text="Название оборудования:" 
+                   Grid.Row="3"
+                   Style="{StaticResource InputLabelStyle}"/>
+        <TextBox x:Name="NameTextBox"
+                 Grid.Row="4"
+                 Style="{StaticResource InputFieldStyle}"/>
+
+        <TextBlock Text="Режимы работы:" 
+                   Grid.Row="5"
+                   Style="{StaticResource InputLabelStyle}"/>
+        <Grid Grid.Row="6" Margin="0,0,0,15">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <StackPanel Grid.Column="0" Margin="0,0,10,0">
+                <TextBlock Text="Активный (часы)" Style="{StaticResource InputLabelStyle}"/>
+                <TextBox x:Name="ActiveModeTextBox" Style="{StaticResource InputFieldStyle}"/>
+            </StackPanel>
+            <StackPanel Grid.Column="1" Margin="10,0,0,0">
+                <TextBlock Text="Пассивный (часы)" Style="{StaticResource InputLabelStyle}"/>
+                <TextBox x:Name="PassiveModeTextBox" Style="{StaticResource InputFieldStyle}"/>
+            </StackPanel>
+        </Grid>
+
+        <StackPanel Grid.Row="7" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Отмена"
+                    Style="{StaticResource DialogButtonStyle}"
+                    Click="CancelButton_Click"/>
+
+            <Button Content="Сохранить"
+                    Style="{StaticResource DialogButtonStyle}"
+                    Margin="10,0,0,0"
+                    Click="SaveButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

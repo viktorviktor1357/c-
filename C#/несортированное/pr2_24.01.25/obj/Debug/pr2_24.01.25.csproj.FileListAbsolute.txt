@@ -1,0 +1,22 @@
+D:\09.02.07\2024-2025\Ву и Ефимова\pr2_24.01.25\pr2_24.01.25\obj\Debug\pr2_24.01.25.csproj.AssemblyReference.cache
+D:\09.02.07\2024-2025\Ву и Ефимова\pr2_24.01.25\pr2_24.01.25\obj\Debug\pr2_24.01.25.csproj.CoreCompileInputs.cache
+D:\09.02.07\2024-2025\Ву и Ефимова\pr2_24.01.25\pr2_24.01.25\bin\Debug\pr2_24.01.25.exe.config
+D:\09.02.07\2024-2025\Ву и Ефимова\pr2_24.01.25\pr2_24.01.25\bin\Debug\pr2_24.01.25.exe
+D:\09.02.07\2024-2025\Ву и Ефимова\pr2_24.01.25\pr2_24.01.25\bin\Debug\pr2_24.01.25.pdb
+D:\09.02.07\2024-2025\Ву и Ефимова\pr2_24.01.25\pr2_24.01.25\obj\Debug\pr2_24.01.25.exe
+D:\09.02.07\2024-2025\Ву и Ефимова\pr2_24.01.25\pr2_24.01.25\obj\Debug\pr2_24.01.25.pdb
+D:\Алгоритмизация и прогр\С#\pr2_24.01.25\pr2_24.01.25\obj\Debug\pr2_24.01.25.csproj.AssemblyReference.cache
+D:\Алгоритмизация и прогр\С#\pr2_24.01.25\pr2_24.01.25\obj\Debug\pr2_24.01.25.csproj.CoreCompileInputs.cache
+D:\Алгоритмизация и прогр\С#\pr2_24.01.25\pr2_24.01.25\obj\Debug\pr2_24.01.25.exe
+D:\Алгоритмизация и прогр\С#\pr2_24.01.25\pr2_24.01.25\obj\Debug\pr2_24.01.25.pdb
+D:\Алгоритмизация и прогр\С#\pr2_24.01.25\pr2_24.01.25\bin\Debug\pr2_24.01.25.exe.config
+D:\Алгоритмизация и прогр\С#\pr2_24.01.25\pr2_24.01.25\bin\Debug\pr2_24.01.25.exe
+D:\Алгоритмизация и прогр\С#\pr2_24.01.25\pr2_24.01.25\bin\Debug\pr2_24.01.25.pdb
+F:\работы кст\павлов\C#\pr2_24.01.25\bin\Debug\pr2_24.01.25.exe.config
+F:\работы кст\павлов\C#\pr2_24.01.25\bin\Debug\pr2_24.01.25.exe
+F:\работы кст\павлов\C#\pr2_24.01.25\bin\Debug\pr2_24.01.25.pdb
+F:\работы кст\павлов\C#\pr2_24.01.25\obj\Debug\pr2_24.01.25.csproj.AssemblyReference.cache
+F:\работы кст\павлов\C#\pr2_24.01.25\obj\Debug\pr2_24.01.25.csproj.SuggestedBindingRedirects.cache
+F:\работы кст\павлов\C#\pr2_24.01.25\obj\Debug\pr2_24.01.25.csproj.CoreCompileInputs.cache
+F:\работы кст\павлов\C#\pr2_24.01.25\obj\Debug\pr2_24.01.25.exe
+F:\работы кст\павлов\C#\pr2_24.01.25\obj\Debug\pr2_24.01.25.pdb

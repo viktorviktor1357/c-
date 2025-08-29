@@ -1,0 +1,7 @@
+F:\работы кст\павлов\C#\dz4_7.02\dz4_7.02\obj\Debug\dz4_7.02.csproj.AssemblyReference.cache
+F:\работы кст\павлов\C#\dz4_7.02\dz4_7.02\obj\Debug\dz4_7.02.csproj.CoreCompileInputs.cache
+F:\работы кст\павлов\C#\dz4_7.02\dz4_7.02\bin\Debug\dz4_7.02.exe.config
+F:\работы кст\павлов\C#\dz4_7.02\dz4_7.02\bin\Debug\dz4_7.02.exe
+F:\работы кст\павлов\C#\dz4_7.02\dz4_7.02\bin\Debug\dz4_7.02.pdb
+F:\работы кст\павлов\C#\dz4_7.02\dz4_7.02\obj\Debug\dz4_7.02.exe
+F:\работы кст\павлов\C#\dz4_7.02\dz4_7.02\obj\Debug\dz4_7.02.pdb

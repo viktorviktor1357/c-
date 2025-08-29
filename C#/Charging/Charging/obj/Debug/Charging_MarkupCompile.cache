@@ -1,0 +1,20 @@
+﻿Charging
+
+
+winexe
+C#
+.cs
+F:\работы кст\павлов\C#\Charging\Charging\obj\Debug\
+Charging
+none
+false
+DEBUG;TRACE
+F:\работы кст\павлов\C#\Charging\Charging\App.xaml
+15540559196
+
+251093113517
+35-2049184702
+AddCategoryWindow.xaml;AddChargeWindow.xaml;AddEquipmentWindow.xaml;AddUserWindow.xaml;AdminDashboardWindow.xaml;CategoriesView.xaml;ChargeHistoryView.xaml;EquipmentToChargeView.xaml;EquipmentView.xaml;LoginWindow.xaml;MainWindow.xaml;OverdueEquipmentView.xaml;ReportsView.xaml;UserDashboardWindow.xaml;UsersView.xaml;
+
+False
+

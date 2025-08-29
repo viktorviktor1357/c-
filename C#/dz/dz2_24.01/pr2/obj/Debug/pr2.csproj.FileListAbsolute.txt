@@ -1,0 +1,7 @@
+C:\Users\trolv\source\repos\pr2\pr2\bin\Debug\pr2.exe.config
+C:\Users\trolv\source\repos\pr2\pr2\bin\Debug\pr2.exe
+C:\Users\trolv\source\repos\pr2\pr2\bin\Debug\pr2.pdb
+C:\Users\trolv\source\repos\pr2\pr2\obj\Debug\pr2.csproj.AssemblyReference.cache
+C:\Users\trolv\source\repos\pr2\pr2\obj\Debug\pr2.csproj.CoreCompileInputs.cache
+C:\Users\trolv\source\repos\pr2\pr2\obj\Debug\pr2.exe
+C:\Users\trolv\source\repos\pr2\pr2\obj\Debug\pr2.pdb

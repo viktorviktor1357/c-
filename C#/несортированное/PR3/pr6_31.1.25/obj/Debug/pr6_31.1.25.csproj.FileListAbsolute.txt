@@ -1,0 +1,14 @@
+G:\Учёба\Павлов\PR3\pr6_31.1.25\bin\Debug\pr6_31.1.25.exe.config
+G:\Учёба\Павлов\PR3\pr6_31.1.25\bin\Debug\pr6_31.1.25.exe
+G:\Учёба\Павлов\PR3\pr6_31.1.25\bin\Debug\pr6_31.1.25.pdb
+G:\Учёба\Павлов\PR3\pr6_31.1.25\obj\Debug\pr6_31.1.25.csproj.AssemblyReference.cache
+G:\Учёба\Павлов\PR3\pr6_31.1.25\obj\Debug\pr6_31.1.25.csproj.CoreCompileInputs.cache
+G:\Учёба\Павлов\PR3\pr6_31.1.25\obj\Debug\pr6_31.1.25.exe
+G:\Учёба\Павлов\PR3\pr6_31.1.25\obj\Debug\pr6_31.1.25.pdb
+S:\Учёба\Павлов\PR3\pr6_31.1.25\bin\Debug\pr6_31.1.25.exe.config
+S:\Учёба\Павлов\PR3\pr6_31.1.25\bin\Debug\pr6_31.1.25.exe
+S:\Учёба\Павлов\PR3\pr6_31.1.25\bin\Debug\pr6_31.1.25.pdb
+S:\Учёба\Павлов\PR3\pr6_31.1.25\obj\Debug\pr6_31.1.25.csproj.AssemblyReference.cache
+S:\Учёба\Павлов\PR3\pr6_31.1.25\obj\Debug\pr6_31.1.25.csproj.CoreCompileInputs.cache
+S:\Учёба\Павлов\PR3\pr6_31.1.25\obj\Debug\pr6_31.1.25.exe
+S:\Учёба\Павлов\PR3\pr6_31.1.25\obj\Debug\pr6_31.1.25.pdb

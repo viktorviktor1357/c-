@@ -1,0 +1,17 @@
+I:\работы кст\павлов\C#\WpfSumAndEvenCheck\WpfSumAndEvenCheck\bin\Debug\WpfSumAndEvenCheck.exe.config
+I:\работы кст\павлов\C#\WpfSumAndEvenCheck\WpfSumAndEvenCheck\bin\Debug\WpfSumAndEvenCheck.exe
+I:\работы кст\павлов\C#\WpfSumAndEvenCheck\WpfSumAndEvenCheck\bin\Debug\WpfSumAndEvenCheck.pdb
+I:\работы кст\павлов\C#\WpfSumAndEvenCheck\WpfSumAndEvenCheck\obj\Debug\WpfSumAndEvenCheck.csproj.AssemblyReference.cache
+I:\работы кст\павлов\C#\WpfSumAndEvenCheck\WpfSumAndEvenCheck\obj\Debug\MainWindow.g.cs
+I:\работы кст\павлов\C#\WpfSumAndEvenCheck\WpfSumAndEvenCheck\obj\Debug\App.g.cs
+I:\работы кст\павлов\C#\WpfSumAndEvenCheck\WpfSumAndEvenCheck\obj\Debug\WpfSumAndEvenCheck_MarkupCompile.cache
+I:\работы кст\павлов\C#\WpfSumAndEvenCheck\WpfSumAndEvenCheck\obj\Debug\WpfSumAndEvenCheck_MarkupCompile.lref
+I:\работы кст\павлов\C#\WpfSumAndEvenCheck\WpfSumAndEvenCheck\obj\Debug\MainWindow.baml
+I:\работы кст\павлов\C#\WpfSumAndEvenCheck\WpfSumAndEvenCheck\obj\Debug\WpfSumAndEvenCheck.g.resources
+I:\работы кст\павлов\C#\WpfSumAndEvenCheck\WpfSumAndEvenCheck\obj\Debug\WpfSumAndEvenCheck.Properties.Resources.resources
+I:\работы кст\павлов\C#\WpfSumAndEvenCheck\WpfSumAndEvenCheck\obj\Debug\WpfSumAndEvenCheck.csproj.GenerateResource.cache
+I:\работы кст\павлов\C#\WpfSumAndEvenCheck\WpfSumAndEvenCheck\obj\Debug\WpfSumAndEvenCheck.csproj.CoreCompileInputs.cache
+I:\работы кст\павлов\C#\WpfSumAndEvenCheck\WpfSumAndEvenCheck\obj\Debug\WpfSumAndEvenCheck.exe
+I:\работы кст\павлов\C#\WpfSumAndEvenCheck\WpfSumAndEvenCheck\obj\Debug\WpfSumAndEvenCheck.pdb
+I:\работы кст\павлов\C#\WpfSumAndEvenCheck\WpfSumAndEvenCheck\obj\Debug\Window1.g.cs
+I:\работы кст\павлов\C#\WpfSumAndEvenCheck\WpfSumAndEvenCheck\obj\Debug\Window1.baml

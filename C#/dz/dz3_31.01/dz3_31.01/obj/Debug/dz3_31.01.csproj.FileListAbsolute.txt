@@ -1,0 +1,7 @@
+C:\Users\trolv\source\repos\dz3_31.01\dz3_31.01\bin\Debug\dz3_31.01.exe.config
+C:\Users\trolv\source\repos\dz3_31.01\dz3_31.01\bin\Debug\dz3_31.01.exe
+C:\Users\trolv\source\repos\dz3_31.01\dz3_31.01\bin\Debug\dz3_31.01.pdb
+C:\Users\trolv\source\repos\dz3_31.01\dz3_31.01\obj\Debug\dz3_31.01.csproj.AssemblyReference.cache
+C:\Users\trolv\source\repos\dz3_31.01\dz3_31.01\obj\Debug\dz3_31.01.csproj.CoreCompileInputs.cache
+C:\Users\trolv\source\repos\dz3_31.01\dz3_31.01\obj\Debug\dz3_31.01.exe
+C:\Users\trolv\source\repos\dz3_31.01\dz3_31.01\obj\Debug\dz3_31.01.pdb

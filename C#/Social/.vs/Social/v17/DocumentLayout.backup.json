@@ -1,0 +1,114 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\Social\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4D7769D3-B867-47D5-A771-C1436736C1FD}|Social.csproj|f:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\c#\\social\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4D7769D3-B867-47D5-A771-C1436736C1FD}|Social.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D7769D3-B867-47D5-A771-C1436736C1FD}|Social.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\Social\\exitwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4D7769D3-B867-47D5-A771-C1436736C1FD}|Social.csproj|solutionrelative:exitwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D7769D3-B867-47D5-A771-C1436736C1FD}|Social.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\Social\\networkwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4D7769D3-B867-47D5-A771-C1436736C1FD}|Social.csproj|solutionrelative:networkwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D7769D3-B867-47D5-A771-C1436736C1FD}|Social.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\Social\\networkwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D7769D3-B867-47D5-A771-C1436736C1FD}|Social.csproj|solutionrelative:networkwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D7769D3-B867-47D5-A771-C1436736C1FD}|Social.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\Social\\exitwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D7769D3-B867-47D5-A771-C1436736C1FD}|Social.csproj|solutionrelative:exitwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D7769D3-B867-47D5-A771-C1436736C1FD}|Social.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\Social\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D7769D3-B867-47D5-A771-C1436736C1FD}|Social.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExitWindow.xaml",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\Social\\ExitWindow.xaml",
+              "RelativeDocumentMoniker": "ExitWindow.xaml",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\Social\\ExitWindow.xaml",
+              "RelativeToolTip": "ExitWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-03T11:42:06.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NetworkWindow.xaml.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\Social\\NetworkWindow.xaml.cs",
+              "RelativeDocumentMoniker": "NetworkWindow.xaml.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\Social\\NetworkWindow.xaml.cs",
+              "RelativeToolTip": "NetworkWindow.xaml.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAgwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T11:40:31.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NetworkWindow.xaml",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\Social\\NetworkWindow.xaml",
+              "RelativeDocumentMoniker": "NetworkWindow.xaml",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\Social\\NetworkWindow.xaml",
+              "RelativeToolTip": "NetworkWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-03T11:38:07.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExitWindow.xaml.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\Social\\ExitWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ExitWindow.xaml.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\Social\\ExitWindow.xaml.cs",
+              "RelativeToolTip": "ExitWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T11:42:40.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\Social\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\Social\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-03T11:32:44.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\Social\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\Social\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T11:32:42.068Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

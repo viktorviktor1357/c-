@@ -1,0 +1,20 @@
+﻿<Window x:Class="WpfSumAndEvenCheck.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfSumAndEvenCheck"
+        mc:Ignorable="d"
+        Title="сумма двух чисел" Height="450" Width="800">
+    <Grid Margin="10">
+        <TextBlock HorizontalAlignment="Left" Margin="61,63,0,0" TextWrapping="Wrap" Text="первое число" VerticalAlignment="Top"/>
+        <TextBlock HorizontalAlignment="Left" Margin="61,99,0,0" TextWrapping="Wrap" Text="второе число" VerticalAlignment="Top"/>
+        <TextBlock Name="result_"  HorizontalAlignment="Left" Margin="148,156,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
+        <TextBox HorizontalAlignment="Left" Margin="148,62,0,0" TextWrapping="Wrap" Text="" Name="first" VerticalAlignment="Top" Width="120"/>
+        <TextBox HorizontalAlignment="Left" Margin="148,98,0,0" TextWrapping="Wrap" Text="" Name="second" VerticalAlignment="Top" Width="120"/>
+        <Button Content="вычислить" HorizontalAlignment="Left" Margin="148,121,0,0" VerticalAlignment="Top" Click="Button_Click"/>
+        <Button Content="проверить число" HorizontalAlignment="Left" Margin="148,200,0,0" VerticalAlignment="Top" Click="Button_Click_1"/>
+        <TextBlock x:Name="chet"  HorizontalAlignment="Left" Margin="148,238,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top"/>
+
+    </Grid>
+</Window>

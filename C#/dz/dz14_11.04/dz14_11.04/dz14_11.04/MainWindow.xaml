@@ -1,0 +1,38 @@
+﻿<Window x:Class="NumberAnalyzer.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:NumberAnalyzer"
+        mc:Ignorable="d"
+        Title="Анализатор чисел" Height="450" Width="600">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Введите целое число от 120 до 1500:" Margin="0,0,0,10"/>
+        <TextBox Grid.Row="1" x:Name="NumberInput" Margin="0,0,0,10" Padding="5"/>
+        <Button Grid.Row="2" Content="Анализировать" Click="AnalyzeButton_Click" Padding="10,5" Margin="0,0,0,20"/>
+
+        <ScrollViewer Grid.Row="3" VerticalScrollBarVisibility="Auto">
+            <StackPanel x:Name="ResultsPanel">
+                <TextBlock Text="Результаты анализа:" FontWeight="Bold" Margin="0,0,0,10"/>
+
+                <StackPanel x:Name="ResultsContainer">
+                    <!-- Результаты будут добавлены программно -->
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+
+        <StatusBar Grid.Row="4">
+            <StatusBarItem>
+                <TextBlock x:Name="StatusText" Text="Введите число и нажмите кнопку"/>
+            </StatusBarItem>
+        </StatusBar>
+    </Grid>
+</Window>

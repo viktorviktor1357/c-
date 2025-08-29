@@ -1,0 +1,469 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\views\\userdashboardwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\views\\userdashboardwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\views\\registrationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\views\\registrationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\views\\equipmentview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\views\\equipmentview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\views\\chargeequipmentwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\views\\chargeequipmentwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\views\\categoriesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\views\\categoriesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\views\\admindashboardwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\views\\admindashboardwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\views\\addequipmentwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\views\\addequipmentwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|f:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\c#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\charging\\charging\\services\\exportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\services\\exportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\views\\equipmentview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\views\\equipmentview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\models\\appdbcontext .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\models\\appdbcontext .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\viewmodels\\admindashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\viewmodels\\admindashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\viewmodels\\addequipmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\viewmodels\\addequipmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\viewmodels\\chargeequipmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\viewmodels\\chargeequipmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\viewmodels\\registrationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\viewmodels\\registrationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\viewmodels\\userdashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\viewmodels\\userdashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\views\\categoriesview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\views\\categoriesview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\models\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\charging\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CC204AAE-23EB-48B6-BB79-D8DF9AB6950D}|Charging\\Charging.csproj|solutionrelative:charging\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoriesView.xaml",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\CategoriesView.xaml",
+              "RelativeDocumentMoniker": "Charging\\Views\\CategoriesView.xaml",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\CategoriesView.xaml",
+              "RelativeToolTip": "Charging\\Views\\CategoriesView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-11T19:37:42.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChargeEquipmentWindow.xaml",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\ChargeEquipmentWindow.xaml",
+              "RelativeDocumentMoniker": "Charging\\Views\\ChargeEquipmentWindow.xaml",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\ChargeEquipmentWindow.xaml",
+              "RelativeToolTip": "Charging\\Views\\ChargeEquipmentWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-11T19:37:28.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EquipmentView.xaml",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\EquipmentView.xaml",
+              "RelativeDocumentMoniker": "Charging\\Views\\EquipmentView.xaml",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\EquipmentView.xaml",
+              "RelativeToolTip": "Charging\\Views\\EquipmentView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-11T19:18:28.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "Charging\\Views\\LoginWindow.xaml",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "Charging\\Views\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-11T19:16:46.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Charging\\Views\\MainWindow.xaml",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "Charging\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-11T19:17:22.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegistrationWindow.xaml",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\RegistrationWindow.xaml",
+              "RelativeDocumentMoniker": "Charging\\Views\\RegistrationWindow.xaml",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\RegistrationWindow.xaml",
+              "RelativeToolTip": "Charging\\Views\\RegistrationWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-11T19:54:26.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserDashboardWindow.xaml",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\UserDashboardWindow.xaml",
+              "RelativeDocumentMoniker": "Charging\\Views\\UserDashboardWindow.xaml",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\UserDashboardWindow.xaml",
+              "RelativeToolTip": "Charging\\Views\\UserDashboardWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-11T19:36:50.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminDashboardWindow.xaml",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\AdminDashboardWindow.xaml",
+              "RelativeDocumentMoniker": "Charging\\Views\\AdminDashboardWindow.xaml",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\AdminDashboardWindow.xaml",
+              "RelativeToolTip": "Charging\\Views\\AdminDashboardWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-11T19:23:28.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddEquipmentWindow.xaml",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\AddEquipmentWindow.xaml",
+              "RelativeDocumentMoniker": "Charging\\Views\\AddEquipmentWindow.xaml",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\AddEquipmentWindow.xaml",
+              "RelativeToolTip": "Charging\\Views\\AddEquipmentWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-11T19:18:39.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Charging\\Views\\LoginWindow.xaml.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "Charging\\Views\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T20:59:45.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExportService.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Services\\ExportService.cs",
+              "RelativeDocumentMoniker": "Charging\\Services\\ExportService.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Services\\ExportService.cs",
+              "RelativeToolTip": "Charging\\Services\\ExportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T19:41:22.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EquipmentView.xaml.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\EquipmentView.xaml.cs",
+              "RelativeDocumentMoniker": "Charging\\Views\\EquipmentView.xaml.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\EquipmentView.xaml.cs",
+              "RelativeToolTip": "Charging\\Views\\EquipmentView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T21:45:48.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Charging\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Charging\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T21:38:56.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppDbContext .cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Models\\AppDbContext .cs",
+              "RelativeDocumentMoniker": "Charging\\Models\\AppDbContext .cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Models\\AppDbContext .cs",
+              "RelativeToolTip": "Charging\\Models\\AppDbContext .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T19:56:22.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminDashboardViewModel.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\ViewModels\\AdminDashboardViewModel.cs",
+              "RelativeDocumentMoniker": "Charging\\ViewModels\\AdminDashboardViewModel.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\ViewModels\\AdminDashboardViewModel.cs",
+              "RelativeToolTip": "Charging\\ViewModels\\AdminDashboardViewModel.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAIwFMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T19:38:40.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AddEquipmentViewModel.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\ViewModels\\AddEquipmentViewModel.cs",
+              "RelativeDocumentMoniker": "Charging\\ViewModels\\AddEquipmentViewModel.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\ViewModels\\AddEquipmentViewModel.cs",
+              "RelativeToolTip": "Charging\\ViewModels\\AddEquipmentViewModel.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAwwGAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T19:39:00.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "Charging\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "Charging\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T19:37:52.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ChargeEquipmentViewModel.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\ViewModels\\ChargeEquipmentViewModel.cs",
+              "RelativeDocumentMoniker": "Charging\\ViewModels\\ChargeEquipmentViewModel.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\ViewModels\\ChargeEquipmentViewModel.cs",
+              "RelativeToolTip": "Charging\\ViewModels\\ChargeEquipmentViewModel.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAwwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T19:39:08.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Charging\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "Charging\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA1wEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T19:24:48.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RegistrationViewModel.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\ViewModels\\RegistrationViewModel.cs",
+              "RelativeDocumentMoniker": "Charging\\ViewModels\\RegistrationViewModel.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\ViewModels\\RegistrationViewModel.cs",
+              "RelativeToolTip": "Charging\\ViewModels\\RegistrationViewModel.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T19:54:34.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserDashboardViewModel.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\ViewModels\\UserDashboardViewModel.cs",
+              "RelativeDocumentMoniker": "Charging\\ViewModels\\UserDashboardViewModel.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\ViewModels\\UserDashboardViewModel.cs",
+              "RelativeToolTip": "Charging\\ViewModels\\UserDashboardViewModel.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAgwG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T19:38:50.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CategoriesView.xaml.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\CategoriesView.xaml.cs",
+              "RelativeDocumentMoniker": "Charging\\Views\\CategoriesView.xaml.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Views\\CategoriesView.xaml.cs",
+              "RelativeToolTip": "Charging\\Views\\CategoriesView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T20:59:35.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Charging\\App.xaml.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\App.xaml.cs",
+              "RelativeToolTip": "Charging\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T19:19:49.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "User.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Charging\\Models\\User.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Models\\User.cs",
+              "RelativeToolTip": "Charging\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T20:24:49.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Equipment.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Models\\Equipment.cs",
+              "RelativeDocumentMoniker": "Charging\\Models\\Equipment.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Models\\Equipment.cs",
+              "RelativeToolTip": "Charging\\Models\\Equipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T20:24:44.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "App.xaml",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\App.xaml",
+              "RelativeDocumentMoniker": "Charging\\App.xaml",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\App.xaml",
+              "RelativeToolTip": "Charging\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-11T19:18:50.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "packages.config",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\packages.config",
+              "RelativeDocumentMoniker": "Charging\\packages.config",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\packages.config",
+              "RelativeToolTip": "Charging\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-11T19:41:35.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Commands\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "Charging\\Commands\\RelayCommand.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\\u043D\u0435\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435\\Charging\\Charging\\Commands\\RelayCommand.cs",
+              "RelativeToolTip": "Charging\\Commands\\RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T19:33:44.096Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+﻿<UserControl x:Class="Charging.Views.EquipmentView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="#FF1E1E1E">
+    <Grid>
+        <DataGrid ItemsSource="{Binding Equipment}" 
+                 AutoGenerateColumns="False" 
+                 CanUserAddRows="False"
+                 Background="#FF252526"
+                 Foreground="White"
+                 BorderBrush="#FF3F51B5"
+                 RowBackground="#FF333337"
+                 AlternatingRowBackground="#FF2D2D30"
+                 HeadersVisibility="Column"
+                 GridLinesVisibility="None">
+
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="№" Binding="{Binding Id}" Width="Auto"/>
+                <DataGridTextColumn Header="Категория" Binding="{Binding Category}"/>
+                <DataGridTextColumn Header="Наименование" Binding="{Binding Name}"/>
+                <DataGridTextColumn Header="Модель" Binding="{Binding Model}"/>
+
+                <DataGridTextColumn Header="Последняя зарядка" 
+                                   Binding="{Binding LastChargeDate, StringFormat=d}"/>
+
+                <DataGridTextColumn Header="Следующая зарядка" 
+                                   Binding="{Binding NextChargeDate, StringFormat=d}">
+                    <DataGridTextColumn.ElementStyle>
+                        <Style TargetType="TextBlock">
+                            <Setter Property="Foreground" Value="White"/>
+                            <Style.Triggers>
+                                <DataTrigger Binding="{Binding IsOverdue}" Value="True">
+                                    <Setter Property="Foreground" Value="Red"/>
+                                    <Setter Property="FontWeight" Value="Bold"/>
+                                </DataTrigger>
+                                <DataTrigger Binding="{Binding NeedsCharging}" Value="True">
+                                    <Setter Property="Foreground" Value="Orange"/>
+                                </DataTrigger>
+                            </Style.Triggers>
+                        </Style>
+                    </DataGridTextColumn.ElementStyle>
+                </DataGridTextColumn>
+
+                <DataGridTextColumn Header="Режим" Binding="{Binding Mode}"/>
+
+                <DataGridTemplateColumn Header="Действия">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal">
+                                <Button Content="Редактировать" 
+                                       Command="{Binding DataContext.SaveEquipmentCommand, RelativeSource={RelativeSource AncestorType=DataGrid}}" 
+                                       CommandParameter="{Binding}"
+                                       Style="{StaticResource GridButtonStyle}"/>
+
+                                <Button Content="Удалить" 
+                                       Command="{Binding DataContext.DeleteEquipmentCommand, RelativeSource={RelativeSource AncestorType=DataGrid}}" 
+                                       CommandParameter="{Binding}"
+                                       Style="{StaticResource GridButtonStyle}"
+                                       Margin="5,0,0,0"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</UserControl>

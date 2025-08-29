@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\trolv\\source\\repos\\dz3_31.01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68F9F19F-C561-4AB1-9027-993A8483E0F3}|dz3_31.01\\dz3_31.01.csproj|c:\\users\\trolv\\source\\repos\\dz3_31.01\\dz3_31.01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68F9F19F-C561-4AB1-9027-993A8483E0F3}|dz3_31.01\\dz3_31.01.csproj|solutionrelative:dz3_31.01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\trolv\\source\\repos\\dz3_31.01\\dz3_31.01\\Program.cs",
+              "RelativeDocumentMoniker": "dz3_31.01\\Program.cs",
+              "ToolTip": "C:\\Users\\trolv\\source\\repos\\dz3_31.01\\dz3_31.01\\Program.cs",
+              "RelativeToolTip": "dz3_31.01\\Program.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwEwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T15:34:26.137Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

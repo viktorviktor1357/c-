@@ -1,0 +1,14 @@
+F:\работы кст\павлов\C#\пример\пример\bin\Debug\пример.exe.config
+F:\работы кст\павлов\C#\пример\пример\bin\Debug\пример.exe
+F:\работы кст\павлов\C#\пример\пример\bin\Debug\пример.pdb
+F:\работы кст\павлов\C#\пример\пример\obj\Debug\пример.csproj.AssemblyReference.cache
+F:\работы кст\павлов\C#\пример\пример\obj\Debug\MainWindow.baml
+F:\работы кст\павлов\C#\пример\пример\obj\Debug\MainWindow.g.cs
+F:\работы кст\павлов\C#\пример\пример\obj\Debug\App.g.cs
+F:\работы кст\павлов\C#\пример\пример\obj\Debug\пример_MarkupCompile.cache
+F:\работы кст\павлов\C#\пример\пример\obj\Debug\пример.g.resources
+F:\работы кст\павлов\C#\пример\пример\obj\Debug\пример.Properties.Resources.resources
+F:\работы кст\павлов\C#\пример\пример\obj\Debug\пример.csproj.GenerateResource.cache
+F:\работы кст\павлов\C#\пример\пример\obj\Debug\пример.csproj.CoreCompileInputs.cache
+F:\работы кст\павлов\C#\пример\пример\obj\Debug\пример.exe
+F:\работы кст\павлов\C#\пример\пример\obj\Debug\пример.pdb

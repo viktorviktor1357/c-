@@ -1,0 +1,145 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97CE7805-CB8E-4172-848F-7A3C1D887894}|TaskSolver\\TaskSolver.csproj|f:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\c#\\tasksolver\\tasksolver\\temperatureconverterwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{97CE7805-CB8E-4172-848F-7A3C1D887894}|TaskSolver\\TaskSolver.csproj|solutionrelative:tasksolver\\temperatureconverterwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CE7805-CB8E-4172-848F-7A3C1D887894}|TaskSolver\\TaskSolver.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\tasksolver\\resistancewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97CE7805-CB8E-4172-848F-7A3C1D887894}|TaskSolver\\TaskSolver.csproj|solutionrelative:tasksolver\\resistancewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CE7805-CB8E-4172-848F-7A3C1D887894}|TaskSolver\\TaskSolver.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\tasksolver\\bankdepositwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97CE7805-CB8E-4172-848F-7A3C1D887894}|TaskSolver\\TaskSolver.csproj|solutionrelative:tasksolver\\bankdepositwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CE7805-CB8E-4172-848F-7A3C1D887894}|TaskSolver\\TaskSolver.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\tasksolver\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{97CE7805-CB8E-4172-848F-7A3C1D887894}|TaskSolver\\TaskSolver.csproj|solutionrelative:tasksolver\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CE7805-CB8E-4172-848F-7A3C1D887894}|TaskSolver\\TaskSolver.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\tasksolver\\resistancewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{97CE7805-CB8E-4172-848F-7A3C1D887894}|TaskSolver\\TaskSolver.csproj|solutionrelative:tasksolver\\resistancewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CE7805-CB8E-4172-848F-7A3C1D887894}|TaskSolver\\TaskSolver.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\tasksolver\\temperatureconverterwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97CE7805-CB8E-4172-848F-7A3C1D887894}|TaskSolver\\TaskSolver.csproj|solutionrelative:tasksolver\\temperatureconverterwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CE7805-CB8E-4172-848F-7A3C1D887894}|TaskSolver\\TaskSolver.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\tasksolver\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97CE7805-CB8E-4172-848F-7A3C1D887894}|TaskSolver\\TaskSolver.csproj|solutionrelative:tasksolver\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97CE7805-CB8E-4172-848F-7A3C1D887894}|TaskSolver\\TaskSolver.csproj|F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\tasksolver\\bankdepositwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{97CE7805-CB8E-4172-848F-7A3C1D887894}|TaskSolver\\TaskSolver.csproj|solutionrelative:tasksolver\\bankdepositwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResistanceWindow.xaml.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\TaskSolver\\ResistanceWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TaskSolver\\ResistanceWindow.xaml.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\TaskSolver\\ResistanceWindow.xaml.cs",
+              "RelativeToolTip": "TaskSolver\\ResistanceWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T18:48:01.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BankDepositWindow.xaml.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\TaskSolver\\BankDepositWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TaskSolver\\BankDepositWindow.xaml.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\TaskSolver\\BankDepositWindow.xaml.cs",
+              "RelativeToolTip": "TaskSolver\\BankDepositWindow.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwBYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T18:48:40.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\TaskSolver\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "TaskSolver\\MainWindow.xaml",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\TaskSolver\\MainWindow.xaml",
+              "RelativeToolTip": "TaskSolver\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-20T18:43:27.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ResistanceWindow.xaml",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\TaskSolver\\ResistanceWindow.xaml",
+              "RelativeDocumentMoniker": "TaskSolver\\ResistanceWindow.xaml",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\TaskSolver\\ResistanceWindow.xaml",
+              "RelativeToolTip": "TaskSolver\\ResistanceWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-20T18:47:46.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TemperatureConverterWindow.xaml.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\TaskSolver\\TemperatureConverterWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TaskSolver\\TemperatureConverterWindow.xaml.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\TaskSolver\\TemperatureConverterWindow.xaml.cs",
+              "RelativeToolTip": "TaskSolver\\TemperatureConverterWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T18:45:23.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TemperatureConverterWindow.xaml",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\TaskSolver\\TemperatureConverterWindow.xaml",
+              "RelativeDocumentMoniker": "TaskSolver\\TemperatureConverterWindow.xaml",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\TaskSolver\\TemperatureConverterWindow.xaml",
+              "RelativeToolTip": "TaskSolver\\TemperatureConverterWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-20T18:44:19.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BankDepositWindow.xaml",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\TaskSolver\\BankDepositWindow.xaml",
+              "RelativeDocumentMoniker": "TaskSolver\\BankDepositWindow.xaml",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\TaskSolver\\BankDepositWindow.xaml",
+              "RelativeToolTip": "TaskSolver\\BankDepositWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-20T18:48:22.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\TaskSolver\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TaskSolver\\MainWindow.xaml.cs",
+              "ToolTip": "F:\\\u0440\u0430\u0431\u043E\u0442\u044B \u043A\u0441\u0442\\\u043F\u0430\u0432\u043B\u043E\u0432\\C#\\TaskSolver\\TaskSolver\\MainWindow.xaml.cs",
+              "RelativeToolTip": "TaskSolver\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAewBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T18:43:27.248Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+G:\2курс\основы_алгоритмизации_и_программирование\C Sharp\wpf\WindowsFormsApp_Paint\WindowsFormsApp_Paint\obj\Debug\WindowsFormsApp_Paint.csproj.AssemblyReference.cache
+G:\2курс\основы_алгоритмизации_и_программирование\C Sharp\wpf\WindowsFormsApp_Paint\WindowsFormsApp_Paint\obj\Debug\WinFormsApp_Paint.Form1.resources
+G:\2курс\основы_алгоритмизации_и_программирование\C Sharp\wpf\WindowsFormsApp_Paint\WindowsFormsApp_Paint\obj\Debug\WindowsFormsApp_Paint.Properties.Resources.resources
+G:\2курс\основы_алгоритмизации_и_программирование\C Sharp\wpf\WindowsFormsApp_Paint\WindowsFormsApp_Paint\obj\Debug\WindowsFormsApp_Paint.csproj.GenerateResource.cache
+G:\2курс\основы_алгоритмизации_и_программирование\C Sharp\wpf\WindowsFormsApp_Paint\WindowsFormsApp_Paint\obj\Debug\WindowsFormsApp_Paint.csproj.CoreCompileInputs.cache
+F:\работы кст\павлов\C#\WindowsFormsApp_Paint\WindowsFormsApp_Paint\obj\Debug\WindowsFormsApp_Paint.csproj.AssemblyReference.cache
+F:\работы кст\павлов\C#\WindowsFormsApp_Paint\WindowsFormsApp_Paint\obj\Debug\WinFormsApp_Paint.Form1.resources
+F:\работы кст\павлов\C#\WindowsFormsApp_Paint\WindowsFormsApp_Paint\obj\Debug\WindowsFormsApp_Paint.Properties.Resources.resources
+F:\работы кст\павлов\C#\WindowsFormsApp_Paint\WindowsFormsApp_Paint\obj\Debug\WindowsFormsApp_Paint.csproj.GenerateResource.cache
+F:\работы кст\павлов\C#\WindowsFormsApp_Paint\WindowsFormsApp_Paint\obj\Debug\WindowsFormsApp_Paint.csproj.CoreCompileInputs.cache
+F:\работы кст\павлов\C#\WindowsFormsApp_Paint\WindowsFormsApp_Paint\bin\Debug\WindowsFormsApp_Paint.exe.config
+F:\работы кст\павлов\C#\WindowsFormsApp_Paint\WindowsFormsApp_Paint\bin\Debug\WindowsFormsApp_Paint.exe
+F:\работы кст\павлов\C#\WindowsFormsApp_Paint\WindowsFormsApp_Paint\bin\Debug\WindowsFormsApp_Paint.pdb
+F:\работы кст\павлов\C#\WindowsFormsApp_Paint\WindowsFormsApp_Paint\obj\Debug\WindowsFormsApp_Paint.exe
+F:\работы кст\павлов\C#\WindowsFormsApp_Paint\WindowsFormsApp_Paint\obj\Debug\WindowsFormsApp_Paint.pdb
